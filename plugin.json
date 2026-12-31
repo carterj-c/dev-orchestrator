@@ -2,7 +2,7 @@
   "name": "dev-orchestrator",
   "displayName": "Dev Orchestrator",
   "version": "1.0.0",
-  "description": "Standing session orchestrator and six specialized subagents (implementer, reviewer, tester, researcher, ci-watcher, ticket-clerk) for planned, delegated software engineering.",
+  "description": "Standing session orchestrator and five specialized subagents (implementer, reviewer, tester, researcher, ticket-clerk) for planned, delegated software engineering.",
   "author": "carterj-c",
   "repository": "https://github.com/carterj-c/dev-orchestrator"
 }
